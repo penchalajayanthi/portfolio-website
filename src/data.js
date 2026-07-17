@@ -1,6 +1,6 @@
 export const data = {
-    name: "Penchalajayanthi",
-    tagline: "CSE(AI) Engineer · Full-Stack Developer · Azure Certified",
+    name: "Penchalajayanthi Uddanti",
+    tagline: "Aspiring Software Engineer | Frontend Developer | React.js |  AI & Cloud Enthusiast",
     github: "https://github.com/penchalajayanthi",
     contact: {
         email: "Penchalajayanthi.Balla@gmail.com",
@@ -8,13 +8,13 @@ export const data = {
     },
     LinkedIn: "https://www.linkedin.com/in/jayanthi-51739b3b7/",
     summary:
-        "Detail-oriented B.Tech graduate in Computer Science (AI) with a CGPA of 8.6. Published researcher in Speech Recognition with hands-on experience in Full-Stack Web Development and Azure Cloud. Microsoft Certified and recognized for excellence in national-level technical competitions. Seeking an entry-level Software Engineering or AI Developer role to build scalable, innovative solutions.",
+        "I am a Computer Science (AI) graduate (2024) and Frontend Developer Intern with hands-on experience in building responsive web applications using React.js, JavaScript, and modern frontend technologies. I have developed full-stack applications, AI-powered projects, and interactive user interfaces while focusing on clean code, performance, and user experience. I enjoy solving real-world problems and continuously learning new technologies to build scalable software solutions.",
     skills: {
         Languages: ["Python (Advanced)", "Java", "C", "JavaScript", "SQL"],
-        Frontend: ["HTML5", "CSS3", "React.js", "React Native", "Bootstrap", "Ant Design"],
+        Frontend: ["HTML5", "CSS3", "React.js", "React Typescript", "React Native", "Bootstrap", "Ant Design"],
         Backend: ["Node.js", "Express.js", "Flask", "REST APIs"],
         Database: ["MongoDB", "SQLite", "SQL"],
-        "Cloud & Tools": ["Microsoft Azure (AI-900)", "AWS", "Git", "GitHub"],
+        "Tools & Cloud": ["Git", "GitHub", "VS Code", "Postman", "Microsoft Azure (AI-900)", "AWS"],
         "AI / ML": ["NLP", "OpenCV", "Speech APIs", "Machine Learning", "Deep Learning"],
     },
     education: [
@@ -23,19 +23,19 @@ export const data = {
         { degree: "Secondary School Certificate (SSC)", cgpa: "9.7", year: "2018" },
     ],
     experience: [
-       
+
 
         {
             role: "Web Development Intern",
             company: "InternPe",
             period: "Apr 2023 – May 2023",
-            badge: null,
+            badge: "Remote",
             bullets: [
                 "Designed and implemented responsive web pages, improving site navigation and UI responsiveness by 20%.",
                 "Collaborated with a remote team to deliver front-end components within strict weekly deadlines.",
             ],
         },
-         {
+        {
             role: "AI-ML Virtual Intern",
             company: "AICTE-EduSkills (Supported by AWS Academy)",
             period: "May 2023 – Jul 2023",
@@ -50,6 +50,23 @@ export const data = {
     ],
     projects: [
         {
+            title: "Zarvo Store – Modern E-Commerce Frontend",
+            type: "Frontend Project",
+            year: "2026",
+            tags: ["React.js", "Vite", "JavaScript", "HTML5", "CSS3"],
+            color: "#6C8CF5",
+            github: "https://github.com/penchalajayanthi/zarvo-store",
+            description:
+                "A modern e-commerce web application built with React and Vite, inspired by leading online shopping platforms. The application focuses on delivering a responsive, intuitive, and feature-rich shopping experience through a clean and scalable frontend architecture.",
+            bullets: [
+                "Developed a responsive shopping interface with product search, filtering, sorting, and category-based navigation.",
+                "Implemented a dynamic shopping cart with live savings calculation and delivery estimates.",
+                "Built Zarvo Pay with simulated UPI transfers, wallet management, and bill payment features.",
+                "Added login/signup pages, order history, customer support chat widget, and Today's Deals section.",
+                "Designed reusable React components and a scalable project structure using React 18 and Vite without external UI libraries."
+            ],
+        },
+        {
             title: "Foodies Restaurant – Full-Stack Food Ordering App",
             type: "Full-Stack Project",
             year: "2026",
@@ -60,7 +77,7 @@ export const data = {
                 "A modern full-stack food ordering web application inspired by Swiggy and Zomato. Users can register, login, browse food items, manage cart quantities, place orders with Cash on Delivery or UPI, and track their orders — all within a responsive and attractive UI.",
             bullets: [
                 "Built end-to-end food ordering flow: registration, login, browsing, cart management, and order placement.",
-                "Integrated Cash on Delivery and UPI payment options with real-time order tracking.",
+                "Integrated multiple payment options including Cash on Delivery and UPI workflow.",
                 "Designed responsive UI using React.js, Bootstrap, and Ant Design for a polished Swiggy/Zomato-inspired experience.",
                 "Powered by Node.js, Express, and MongoDB for scalable backend and data persistence.",
             ],
@@ -69,7 +86,7 @@ export const data = {
             title: "AI Chatbot – Flask & Groq API",
             type: "AI Project",
             year: "2026",
-            tags: ["Flask", "Groq API", "SQLite", "JavaScript", "HTML/CSS"],
+            tags: ["Flask", "SQLite", "JavaScript", "HTML/CSS", "Groq LLM API"],
             color: "#AFA9EC",
             github: "https://github.com/penchalajayanthi/ai-chatbot-flask",
             description:
@@ -112,11 +129,13 @@ export const data = {
     ],
     certifications: [
         "Microsoft Certified: Azure AI Fundamentals (AI-900)",
-        "Introduction to Large Language Models – Google Cloud & Simplilearn SkillUp (Apr 2026)",
-        "AI-ML Virtual Internship – AICTE-EduSkills, Supported by AWS Academy (2023)",
-        "Python Programming Specialist – Workshop Certification",
-        "Common Internship Test – Verified",
+        "Basics of Microsoft Power BI – UniAthena & Cambridge International Qualifications (2026)",
+        "Introduction to Large Language Models – Google Cloud & Simplilearn SkillUp (2026)",
+        "Essential SQL Skills for Data Beginners – Analytics Vidhya (2026)",
+        "AI-ML Virtual Internship – AICTE-EduSkills (AWS Academy)",
         "InternPe Web Development Certification",
+        "Python Programming Specialist",
+        "Common Internship Test – Verified"
     ],
     awards: [
         "National Participant – Flipkart GRiD 5.0 (Technical Challenge)",
