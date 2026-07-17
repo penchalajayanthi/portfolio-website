@@ -6,13 +6,14 @@ A modern and responsive personal portfolio website built using React.js to showc
 
 ## Features
 
-- Modern Dark UI
+- Modern Dark-Themed UI
 - Fully Responsive Design
-- Projects Showcase
-- Skills Section
 - About Me Section
+- Technical Skills Showcase
+- Featured Projects with GitHub Links
+- Education & Certifications
 - Contact Information
-- Smooth User Experience
+- Clean and User-Friendly Navigation
 
 ---
 
@@ -107,14 +108,13 @@ npm run deploy
 ```
 
 ---
-
 ## Featured Projects
 
 | Project | Technology | GitHub |
 |---|---|---|
-| Foodies Restaurant Web App | React, Node.js, MongoDB | https://github.com/penchalajayanthi/restaurant-web-app |
-| AI Chatbot Flask | Flask, Groq API | https://github.com/penchalajayanthi/ai-chatbot-flask |
-
+| Zarvo Store | React.js, Vite, JavaScript | https://github.com/penchalajayanthi/Zarvo-Store |
+| Foodies Restaurant Web App | React.js, Node.js, Express.js, MongoDB | https://github.com/penchalajayanthi/restaurant-web-app |
+| AI Chatbot Flask | Flask, Groq LLM API, SQLite | https://github.com/penchalajayanthi/ai-chatbot-flask |
 ---
 
 ## Author
@@ -127,7 +127,10 @@ GitHub: https://github.com/penchalajayanthi
 
 ## Future Improvements
 
-- Add animations
-- Add blog section
+- Add project live demo links
 - Add downloadable resume
-- Add contact form backend
+- Add backend-powered contact form
+- Integrate dark/light theme toggle
+- Add project filtering by technology
+- Include blog and technical articles
+- Enhance animations and page transitions
