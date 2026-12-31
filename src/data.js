@@ -13,7 +13,7 @@ export const data = {
         Languages: ["Python (Advanced)", "Java", "C", "JavaScript", "SQL"],
         Frontend: ["HTML5", "CSS3", "React.js", "React Typescript", "React Native", "Bootstrap", "Ant Design"],
         Backend: ["Node.js", "Express.js", "Flask", "REST APIs"],
-        Database: ["MongoDB", "SQLite", "SQL"],
+        Database: ["MongoDB", "SQLite"],
         "Tools & Cloud": ["Git", "GitHub", "VS Code", "Postman", "Microsoft Azure (AI-900)", "AWS"],
         "AI / ML": ["NLP", "OpenCV", "Speech APIs", "Machine Learning", "Deep Learning"],
     },
@@ -24,7 +24,16 @@ export const data = {
     ],
     experience: [
 
-
+        {
+            role: "Frontend Developer Intern",
+            company: "Internmo",
+            period: "july 2026 – September 2026",
+            badge: "Remote",
+            bullets: [
+                "Developed responsive, reusable user interface components using React.js, HTML5, and CSS3, ensuring consistent layouts across mobile, tablet, and desktop screens.",
+                "Worked with the team to implement UI features, resolve front-end issues, and deliver tasks within internship timelines.",
+            ],
+        },
         {
             role: "Web Development Intern",
             company: "InternPe",
@@ -35,6 +44,7 @@ export const data = {
                 "Collaborated with a remote team to deliver front-end components within strict weekly deadlines.",
             ],
         },
+        
         {
             role: "AI-ML Virtual Intern",
             company: "AICTE-EduSkills (Supported by AWS Academy)",
@@ -48,7 +58,57 @@ export const data = {
             ],
         },
     ],
-    projects: [
+    projects: [ 
+        {
+            title: "VertexLearnAI – AI-Augmented Learning Management System",
+            type: "Frontend Project",
+            year: "2026",
+            tags: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "Redux Toolkit", "TanStack Query"],
+            color: "#E5B567",
+            github: "https://github.com/penchalajayanthi/VertexLearnAI",
+            live: "https://vertexlearn-ai-red.vercel.app",
+            description:
+                "A learning management system frontend with dedicated workspaces for students, instructors, and administrators, including an AI tutor interface, quizzes, and progress tracking.",
+            bullets: [
+                "Built role-based workspaces for students, instructors, and administrators with protected routes.",
+                "Developed a course player with video lessons, notes, and bookmarks.",
+                "Designed an AI tutor chat interface with suggested prompts and typing indicators.",
+                "Created learning analytics views for course progress, quiz scores, and assignment performance.",
+            ],
+        },
+        {
+            title: "ShopSphere AI – Smart E-Commerce Web App",
+            type: "Frontend Project",
+            year: "2026",
+            tags: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "React Router"],
+            color: "#E58FB1",
+            github: "https://github.com/penchalajayanthi/ShopSphere",
+            live: "https://shop-sphere-three-beryl.vercel.app",
+            description:
+                "An e-commerce web application with a rule-based shopping assistant and personalized product recommendations, using local data and localStorage.",
+            bullets: [
+                "Built the shopping flow with search, category filters, cart, wishlist, checkout, and order tracking.",
+                "Developed a rule-based shopping assistant that suggests products based on user requirements.",
+                "Implemented recommendations such as similar products, recently viewed, and frequently bought together.",
+                "Created customer and admin dashboards, product reviews, and responsive layouts.",
+            ],
+        },
+        {
+            title: "MedCore HMS – Hospital Management System",
+            type: "Frontend Project",
+            year: "2026",
+            tags: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Zod"],
+            color: "#6FC3DF",
+            github: "https://github.com/penchalajayanthi/MedCore-HMS",
+            description:
+                "A hospital management system interface for handling patients, doctors, appointments, medical records, pharmacy, laboratory, and billing.",
+            bullets: [
+                "Designed modules for patients, doctors, appointments, prescriptions, laboratory, pharmacy, and departments.",
+                "Built authentication screens for login, registration, password reset, and email verification.",
+                "Added billing and invoice management with CSV export.",
+                "Developed a responsive dashboard layout using the Next.js App Router.",
+            ],
+        },
         {
             title: "Zarvo Store – Modern E-Commerce Frontend",
             type: "Frontend Project",
